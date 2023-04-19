@@ -8,3 +8,6 @@ The expected input is to input a file with the following format. For data which 
 
 The first row of the input can contain group identification, and current accepts 6 groups. Colors are automatically assigned in the following order.
 ![ColorBarOrder](https://user-images.githubusercontent.com/39865746/233199920-8d6c529d-9a00-4d61-aff8-bfed87d7ab4e.png)
+
+### Example output result
+![Clustergram](https://user-images.githubusercontent.com/39865746/233200398-4f519654-20a1-4da4-94bc-de4b5ff7d207.png)
