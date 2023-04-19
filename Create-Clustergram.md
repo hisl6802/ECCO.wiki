@@ -2,6 +2,7 @@ The create clustergrams functionality creates a clustergram using the [seaborn](
  
 ![ClusterSelectionHomePage](https://user-images.githubusercontent.com/39865746/233198044-34e38761-20e0-4e01-94e4-02bbbc5a9385.PNG)
 
+### Expected Input
 The expected input is to input a file with the following format. For data which is not mass spectrometry data the mz and rtmed columns can be placeholders.
 ![ExpectedInpout](https://user-images.githubusercontent.com/39865746/233200012-c701598c-96f9-44d9-a4e7-9b788bb8b593.PNG)
 
