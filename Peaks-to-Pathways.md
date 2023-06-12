@@ -1,1 +1,2 @@
 ## Functionality
+The peaks to pathways function is responsible for converting clusters output from ensemble clustering to peaks to pathways files compatible with the mummichog algorithm. The user is first prompted to select the original data file input to ensemble clustering and then the directory containing the ensemble clustering files. A directory of ensemble clustering files is automatically created by the ensemble clustering functionality and can be input here.  
