@@ -6,4 +6,4 @@ Welcome to the ECCO wiki pages!
 
 ECCO is a user interface known as the Clustering Toolbox that allows for end-to-end clustering analyses, created, developed, and maintained by Brady Hislop.
 
-[Brady Hislop](https://www.python.org/)
+[Brady Hislop](www.linkedin.com/in/brady-hislop)
